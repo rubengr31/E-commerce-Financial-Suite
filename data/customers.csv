@@ -1,0 +1,6 @@
+customer_id,signup_date,country,age,gender,email_confirmed
+C0001,2020-01-05,US,34,M,1
+C0002,2020-03-10,US,45,F,1
+C0003,2021-07-22,US,29,F,0
+C0004,2021-11-15,US,51,M,1
+C0005,2022-02-01,US,23,M,1
